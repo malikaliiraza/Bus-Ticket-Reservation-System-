@@ -1,6 +1,7 @@
 # 🚌 Bus Ticket Reservation System
 
 A menu-driven C++ application for managing bus ticket reservations with seat availability tracking, fare calculation, and role-based discounts for students, faculty, and staff.
+**Live demo:** https://bus-ticket-reservation-pk.web.app
 
 **Built by Malik Ali Raza**
 
